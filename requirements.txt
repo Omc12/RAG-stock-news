@@ -1,0 +1,5 @@
+sentence-transformers
+rank-bm25
+feedparser
+newspaper3k
+numpy

@@ -3,3 +3,5 @@ rank-bm25
 feedparser
 newspaper3k
 numpy
+python-dotenv
+google-generativeai

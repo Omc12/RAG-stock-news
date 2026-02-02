@@ -21,3 +21,4 @@ def fetch_news(ticker, limit=8):
             continue
 
     return articles
+
